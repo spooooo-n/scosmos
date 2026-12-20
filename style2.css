@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@400;500;700&family=Noto+Sans+KR:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:black;
+    color: white;
+    width: 180vw;
+    min-height: 140vh;
+    overflow-x: hidden;
+    font-family: 'Noto Serif KR';
+}
+
+.head {
+    list-style: none;
+    position: absolute;
+    top: 2vh;
+    left: 3vw;
+    font-family: 'Gowun Batang';
+    font-size: 190px;
+    font-weight: 500;
+    letter-spacing: -0.1em;
+    white-space: nowrap;
+}
+
+dl {
+    list-style: none;
+    position: absolute;
+    display: flex;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+dl li {
+    list-style: none;
+    white-space: nowrap;
+}
+
+.andromeda {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1px;
+    top: 8vh;
+    right: 22vw;
+    font-family: 'Noto Serif KR';
+    font-size: 15px;
+    letter-spacing: 0.35em;
+    line-height: 2;
+}
+
+.aquarius {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 18px;
+    row-gap: 2px;
+    width: 34vw;
+    top: 38vh;
+    left: 7vw;
+    font-family: 'Noto Sans KR';
+    font-size: 20px;
+    font-weight: 200;
+    letter-spacing: -0.2em;
+}
+
+.aquila {
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 16px;
+    width: 38vw;
+    top: 69vh;
+    right: 7vw;
+    font-family: 'Gowun Batang';
+    font-size: 23px;
+    letter-spacing: 0.1em;
+    line-height: 1;
+}
+
+.ara {
+    flex-direction: column;
+    top: 60vh;
+    left: 12vw;
+    font-family: 'Noto Serif KR';
+    font-size: 10px;
+}
+
+.aries {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+    width: 30vw;
+    top: 53vh;
+    left: 37vw;
+    font-family: 'Noto Sans KR';
+    font-size: 13px;
+    font-weight: 100;
+    letter-spacing: 2em;
+}
+
+.auriga {
+    flex-direction: column;
+    top: 77vh;
+    left: 8vw;
+    font-family: 'Gowun Batang';
+    font-size: 18px;
+    letter-spacing: 3.5em;
+    line-height: 3;
+}
+
+.bootes {
+    flex-direction: column;
+    top: 27vh;
+    right: 8vw;
+    font-family: 'Noto Sans KR';
+    font-size: 10px;
+    font-weight: 300;
+    letter-spacing: 0.14em;
+}
+
+.cancer {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px 40px;
+    width: 35vw;
+    top: 90vh;
+    left: 43vw;
+    font-family: 'Noto Serif KR';
+    font-size: 13px;
+    letter-spacing: 0.05em;
+}
